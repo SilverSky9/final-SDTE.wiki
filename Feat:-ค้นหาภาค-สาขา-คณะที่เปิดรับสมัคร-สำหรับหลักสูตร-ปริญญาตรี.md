@@ -6,6 +6,9 @@
 5. ผู้ใช้งานค้นหาด้วย "ค้นหาหลักสูตร ไทย / นานาชาติ"
 6. (optional) ผู้ใช้งานค้นหาด้วย "คำค้นหาเพิ่มเติม (Enter เพื่อแยกคำ) [ระบบจะค้นจากชื่อคณะ,หลักสูตร]"
 
+# Task Management
+### Trello Management board [Link](https://trello.com/invite/b/cc6UpAlr/b5380ca5ead0be7a8e86ddb3e979dfed/final-sdte)
+
 
 # Acceptance Tests
 | Case No. |        Case Name        | Case Description |    Input   |               Expected Result               |              Test Result             |
